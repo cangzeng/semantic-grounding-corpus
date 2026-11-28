@@ -1,19 +1,21 @@
 # ANCHORING — 引用格式 / citation format
 
-登记行的 source_anchor 字段统一使用：
+登记行的 source_anchor 字段统一使用文本轨（text track）：
 
-    semantic-grounding-corpus/attachments/ATT-NN.md@<full-commit-sha>:"<引用文本前 8-16 字前缀>"
+    semantic-grounding-corpus/attachments/text/ATT-NN.md@<full-commit-sha>:"<引用文本前 8-16 字前缀>"
 
 - commit-sha 给出版本锚（L0 的位置与版本两项齐备）；
 - 引用前缀给出段内定位，便于人工核读；
 - 若引用跨段落，用 "|" 连接多个前缀；
 - 本格式同时适用于中英双语登记行的 source_anchor_zh。
 
-## 核读程序 / verification procedure
+## 双轨核读 / two-track verification
 
-1. 按 commit-sha 取回附件文件（版本锁定，不受 main 后续改动影响）；
-2. 在文件中定位引用前缀，逐字核对；
-3. 用 MANIFEST.txt 对应行的 sha256 验证文件未被篡改。
+文本轨只是 PDF 的逐字抽取，不是独立权威。一条锚点成立需三步：
 
-三步分别锁定：版本（commit）、段落（前缀）、字节（sha256）。
-三者齐全才算 L0 可验；缺任一项的锚点登记为 `filed` 但不可闭合。
+1. 按 commit-sha 取回 `attachments/text/ATT-NN.md`，定位引用前缀；
+2. 回到同 commit 的 `attachments/ATT-NN.pdf`，按该前缀在原 PDF 中核读；
+3. 用 MANIFEST.txt 对应行验证 PDF 的 sha256（文本轨另有自己的 sha256 行）。
+
+前缀在文本轨存在但 PDF 中找不到 ⇒ 抽取错误，登记为债务，锚点判 `filed` 不可闭合。
+三步齐全才算 L0 可验。
