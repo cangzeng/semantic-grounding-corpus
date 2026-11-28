@@ -1,43 +1,42 @@
 # semantic-grounding-corpus — 语料与锚点材料 / Corpus and anchor material
 
 **导航框 / Navigation frame**: this repository is CITATION MATERIAL, not a claim board.
-Every claim stated in these attachments has its status in the register:
+Every claim stated in these papers has its status in the register:
 [cangzeng/agent-math-ledger](https://github.com/cangzeng/agent-math-ledger).
 Status vocabulary: VERIFIED (certificate-anchored) / FALSIFIED (refutation-anchored) /
 SUSPENDED (registered, carrying no evaluation outcome yet — specifically NOT failed).
 This repository holds no authority over any claim's status.
 
 **单向依赖 / One-way dependency**: register rows cite INTO this corpus
-(`attachments/ATT-NN.md@<commit-sha>:"<quote-prefix>"`); this corpus never points back.
-**完整性 / Integrity**: MANIFEST.txt lists sha256 of every attachment file.
-**语言 / Language**: source text is Chinese (verbatim); register rows carry statement_en
-with translation alignment registered as debt.
+(`attachments/text/ATT-NN.md@<commit-sha>:"<quote-prefix>"`); this corpus never points back.
+**完整性 / Integrity**: MANIFEST.txt lists sha256 of every file in `attachments/`.
+**语言 / Language**: source papers are the English PDFs; `attachments/text/` is a
+line-wrapped text extraction of those same PDFs, provided for verbatim quote-location only.
+A quote is valid only if it appears in BOTH the extracted text and the PDF it came from.
 
 ## 收录内容 / Contents
 
-语义落地系列大纲之附件 1–12：标题与摘要段，逐字取自
-`语义落地大纲.docx`（LaTeX 记号保持原状——语料是源，不是成稿）。
-各篇的完整 LaTeX 全文与 PDF 不在本仓；本仓只承担 L0 位置/版本锚定所需的**可引用文本**。
+语义落地系列论文 1–12 的英文 PDF 全文（原样），以及各 PDF 的逐字文本抽取
+（供 `source_anchor` 定位；带 PDF 换行的文本保留原状，不重新排版）。
 
-| # | 标题（大纲原文） |
+| # | Paper title (as printed) |
 |---|---|
-| 01 | 三层审查下的千禧年问题：判据操作化、辖区裁决与解除悬置的条件 |
-| 02 | 语法保持与语义悬置：可验证性约束的辖区边界 |
-| 03 | 计算与证明边界的联合悬置：证书类型、极性不对称与编码阻碍 |
-| 04 | 非确定性的物理地位：量词语义、资源判据与复杂性类重建的模型依赖性 |
-| 05 | 截断的汇率：极限可判定性的算术层级与收敛模数证书 |
-| 06 | 黎曼假设的算术地位与形式化证明的可信分层：从谓词分离到阅读带宽刚性 |
-| 07 | 可计算的 ζ 函数与零点枚举：认证计算、反驳通道的完备性与测度论刻画的平凡化 |
-| 08 | 有限验证的极限：单边通道、尾部违背与误差闭合 |
-| 09 | 悬置状态机：判定层、登记纪律与成本估计的可靠性判据 |
-| 10 | 信任表面：可复现验证如何使信任规模与证明规模解耦 |
-| 11 | 证明文本的结构函数：理解债务、覆盖证书与单边无界性 |
-| 12 | 陈述对齐：跨语言对应的稠密失效定理与证据分层 |
+| 01 | Millennium Problems under Three-Layer Review: Criterion Operationalisation, Jurisdictional Adjudication, and Conditions for Lifting Suspension |
+| 02 | Grammar Preservation and Semantic Suspension: The Jurisdictional Boundary of Verifiability Constraints |
+| 03 | Joint Suspension of Computational and Proof Boundaries: Certificate Types, Polarity Asymmetry, and Coding Obstruction |
+| 04 | The Physical Status of Nondeterminism: Quantifier Semantics, Resource Criteria, and the Model-Dependence of Complexity-Class Reconstruction |
+| 05 | The Exchange Rate of Truncation: The Arithmetic Hierarchy of Limit Decidability and Convergence-Modulus Certificates |
+| 06 | The Arithmetic Status of the Riemann Hypothesis and the Credibility Layering of Formalized Proofs: From Predicate Separation to Reading-Bandwidth Rigidity |
+| 07 | Computable Zeta Function and Zero Enumeration: Certified Computation, Completeness of the Refutation Channel |
+| 08 | The Limits of Finite Verification: One-Sided Channels, Tail Violations, and Error Closure |
+| 09 | The Suspension State Machine: Decision Layers, Registration Discipline, and Reliability Criteria for Cost Estimates |
+| 10 | The Trust Surface: How Reproducible Verification Decouples the Scale of Trust from the Scale of Proof |
+| 11 | The Structure Function of Proof Texts: Understanding Debt, Coverage Certificates, and One-Sided Unboundedness |
+| 12 | Statement Alignment: Dense Failure Theorems and Evidence Stratification for Cross-Language Correspondence |
 
-## 出处声明 / Provenance
+## 双轨结构 / Two-track layout
 
-本仓 12 个附件由**本机** `F:\投稿\101\物理\555\000语义落地\语义落地大纲.docx`
-拆出并重算 sha256（见 MANIFEST.txt）。交付方提供的 `MANIFEST.txt` 中 12 个哈希
-（`a7393f46…` 起）属于其沙箱内的另一份文本，那 12 个文件的字节从未交付到本机，
-故**不可复现，也不被本仓采用**。本仓只对自己的字节负责；ROW-0018 的完整性悬赏
-以本仓 MANIFEST 为基准，而非对方沙箱的哈希。
+- `attachments/ATT-NN.pdf` — 论文原文，权威引用对象；MANIFEST 记其 sha256。
+- `attachments/text/ATT-NN.md` — 从该 PDF 逐字抽取的文本，只做定位用，不独立主张任何命题。
+
+引用行走文本轨，核读时回到 PDF 轨；两轨不一致时以 PDF 为准，并把差异登记为翻译/提取债务。
