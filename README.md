@@ -40,3 +40,10 @@ A quote is valid only if it appears in BOTH the extracted text and the PDF it ca
 - `attachments/text/ATT-NN.md` — 从该 PDF 逐字抽取的文本，只做定位用，不独立主张任何命题。
 
 引用行走文本轨，核读时回到 PDF 轨；两轨不一致时以 PDF 为准，并把差异登记为翻译/提取债务。
+
+## 其他语料仓 / Other corpus repositories
+
+- [theoretical-cartography-corpus](https://github.com/cangzeng/theoretical-cartography-corpus)
+- [axiom-dynamics-corpus](https://github.com/cangzeng/axiom-dynamics-corpus)
+- [negative-information-corpus](https://github.com/cangzeng/negative-information-corpus)
+- [constraint-failure-corpus](https://github.com/cangzeng/constraint-failure-corpus)
