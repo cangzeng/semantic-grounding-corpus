@@ -19,3 +19,19 @@
 
 前缀在文本轨存在但 PDF 中找不到 ⇒ 抽取错误，登记为债务，锚点判 `filed` 不可闭合。
 三步齐全才算 L0 可验。
+
+## theory-of 映射 / provenance mapping
+
+This table records lineage, not equivalence. A downstream row may cite the source for the shape of a field; the row's claim remains the row's own.
+
+| source | downstream shape |
+|---|---|
+| ATT-09 The Suspension State Machine | row schema: fields, three-valued state, budget tuple t,L,k,E |
+| ATT-01 Millennium Problems under Three-Layer Review | BACKEND-FAITHFULNESS stratification |
+| ATT-12 Statement Alignment | Γ undecidability theorem family |
+| ATT-05 The Exchange Rate of Truncation | physics-ledger frozen window |
+| ATT-07 Computable Zeta Function | falsification refutation shape |
+| ATT-10 The Trust Surface | Judgment 0 leakage table |
+| ATT-02 Grammar Preservation | Judgment 0 Corollary 2 |
+
+Reading rule: the mapping is a provenance statement; it does not upgrade any `programmatic` statement into a theorem.
