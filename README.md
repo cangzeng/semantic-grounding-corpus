@@ -47,3 +47,18 @@ A quote is valid only if it appears in BOTH the extracted text and the PDF it ca
 - [axiom-dynamics-corpus](https://github.com/cangzeng/axiom-dynamics-corpus)
 - [negative-information-corpus](https://github.com/cangzeng/negative-information-corpus)
 - [constraint-failure-corpus](https://github.com/cangzeng/constraint-failure-corpus)
+
+# theory-of provenance
+
+This corpus is the provenance source of the register's row schema and its evidence vocabulary. The mapping is registered in ANCHORING.md; it is a lineage statement, not a claim of equivalence.
+
+- ATT-09 ↔ row schema (fields, three-valued state, budget tuple t,L,k,E)
+- ATT-01 ↔ BACKEND-FAITHFULNESS stratification
+- ATT-12 ↔ Γ undecidability theorem family
+- ATT-05 ↔ physics-ledger frozen window
+- ATT-07 ↔ falsification refutation shape
+- ATT-10 ↔ Judgment 0 leakage table
+- ATT-02 ↔ Judgment 0 Corollary 2
+
+Reading rule: a downstream row may cite the source paper for the shape of a field, but the row's content is still the row's own claim.
+
