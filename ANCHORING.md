@@ -28,6 +28,7 @@ This table records lineage, not equivalence. A downstream row may cite the sourc
 |---|---|
 | ATT-0A The Fibre Structure of Conditional Evidence | vacuity chain: premise-consumption status (`recorded` vs `proven`); source-scan decidable in O(\|D\|·\|T\|) (Thm 7.4); sharpness bound sits at Π⁰₂ (Thm 8.3) |
 | ATT-0B The Arithmetic Hierarchy of Evidence Spectra | spectrum triple (`limit_hierarchy`, `modulus_degree`, `channel_bound`); `first_close ⟺ modulus_degree == 0` (Thm 3.1); modulus is not an encoding invariant (Thm 8.2) → bare-mileage lint |
+| ATT-0C Stability of Meaning and the Separation of Criteria | criterion separation under rewriting: confluence is a critical-pair obligation, not an adjective (Thm 1, Thm 9) → `confluence-scope.json` + `confluence_gate.py`; undecidability / required extra-system induction / in-system undefinability (Thm 6, 7, 8) → residue codes `NO_DECIDER` / `NO_META_RESOURCE` / `NO_EXPRESSION`; observation bounds the candidate family but locating needs another source (Thm 10, Prop 4) → `correction_set` slot in `agent-physics-ledger` |
 | ATT-13 The Trust Surface as a Computational Base | trust-surface five-element oracle set, no 4-subset covers (Thm 3.3); understanding debt same order as prefix complexity (Thm 4.3), recordable not estimable; alignment failure is meager, not empty (Thm 6.2) |
 | ATT-09 The Suspension State Machine | row schema: fields, three-valued state, budget tuple t,L,k,E |
 | ATT-01 Millennium Problems under Three-Layer Review | BACKEND-FAITHFULNESS stratification |
