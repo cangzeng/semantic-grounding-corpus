@@ -16,18 +16,22 @@ A quote is valid only if it appears in BOTH the extracted text and the PDF it ca
 
 ## 收录内容 / Contents
 
-语义落地系列论文 0A、0B、0C、1–13 的英文 PDF 全文（原样），以及各 PDF 的逐字文本抽取
+语义落地系列论文 0A、0B、0C、0D、1–13 的英文 PDF 全文（原样），以及各 PDF 的逐字文本抽取
 （供 `source_anchor` 定位；带 PDF 换行的文本保留原状，不重新排版）。
 0A/0B 是在 1 之前成文的支线（故取编号 0A/0B，不占用 1–13）；13 是 10 的续篇，
 把信任面从"脱钩"推进到"作为计算基的五元极小性"，成文于 2026-12-12。
 0C 是 0 线的第三篇：把"意义的稳定性"改写成重写系统的合流/终止问题，并据此把数学确定性与
 经验确定性判据分立；成文于 2026-12-15，其结构判据已在账本侧被引用（映射见 ANCHORING.md）。
+0D 是 0 线的第四篇：以判别需求（discriminative demand）统合变分层、组织层与结算层，
+给出饱和、耦合界、溯源衰减下的规则增殖与吞吐衰减、自结算零权重、三值严格优势与溯源账本免疫/可检测性七条定理，
+并写成五条 verdict grammar 规则；成文于 2026-12-18（映射见 ANCHORING.md）。
 
 | # | Paper title (as printed) |
 |---|---|
 | 0A | The Fibre Structure of Conditional Evidence - Cartesian Lifting, Ordinal Depth, and Linear Non-Vacuity |
 | 0B | The Arithmetic Hierarchy of Evidence Spectra - 0'-Computable Moduli, Priority Constructions, and Degree Invariants of Recoding |
 | 0C | Stability of Meaning and the Separation of Criteria - Mathematical Certainty and Empirical Certainty from the Perspective of Rewriting Systems |
+| 0D | The Explicit Installation of Discriminative Demand - Measure Collapse, Rule Proliferation and Three-Valued Settlement |
 | 01 | Millennium Problems under Three-Layer Review: Criterion Operationalisation, Jurisdictional Adjudication, and Conditions for Lifting Suspension |
 | 02 | Grammar Preservation and Semantic Suspension: The Jurisdictional Boundary of Verifiability Constraints |
 | 03 | Joint Suspension of Computational and Proof Boundaries: Certificate Types, Polarity Asymmetry, and Coding Obstruction |
